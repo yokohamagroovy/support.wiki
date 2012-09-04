@@ -13,6 +13,16 @@ Welcome to the support wiki!
 </tr>
 
 <tr>
+<td>#04</td>
+<td>2012/09/18(火)<br />20:00〜22:00<br />(※予定)</td>
+<td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
+<td>『プログラミングgroovy』<br />写経＆実践</td>
+<td>第3章 3.7 コレクション 〜</td>
+<td>詳細</td>
+<td>URL</td>
+</tr>
+
+<tr>
 <td>#03</td>
 <td>2012/09/04(火)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>

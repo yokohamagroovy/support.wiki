@@ -16,30 +16,30 @@ Welcome to the support wiki!
 <td>#3</td>
 <td>2012/09/04(火)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
-<td>『プログラミングgroovy』<br />写経＆実践</th>
-<td>第3章 3.6 クロージャ まで</th>
-<td><a href="https://github.com/yokohamagroovy/support/wiki/20120904-vol.03">詳細</a></th>
-<td><a href="http://togetter.com/li/367626" target="_blank">URL</a></th>
+<td>『プログラミングgroovy』<br />写経＆実践</td>
+<td>第3章 3.6 クロージャ まで</td>
+<td><a href="https://github.com/yokohamagroovy/support/wiki/20120904-vol.03">詳細</a></td>
+<td><a href="http://togetter.com/li/367626" target="_blank">URL</a></td>
 </tr>
 
 <tr>
 <td>#2</td>
 <td>2012/08/20(月)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
-<td>『プログラミングgroovy』<br />写経＆実践</th>
-<td>第3章 3.3 プログラムの構成〜<br />第3章 3.5 データ型 まで</th>
-<td><a href="https://github.com/yokohamagroovy/support/wiki/20120820-vol.02">詳細</a></th>
-<td><a href="http://togetter.com/li/358862" target="_blank">URL</a></th>
+<td>『プログラミングgroovy』<br />写経＆実践</td>
+<td>第3章 3.3 プログラムの構成〜<br />第3章 3.5 データ型 まで</td>
+<td><a href="https://github.com/yokohamagroovy/support/wiki/20120820-vol.02">詳細</a></td>
+<td><a href="http://togetter.com/li/358862" target="_blank">URL</a></td>
 </tr>
 
 <tr>
 <td>#1</td>
 <td>2012/08/07(火)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
-<td>『プログラミングgroovy』<br />写経＆実践</th>
-<td>第1章〜<br />第3章 3.2 ひとめぐり まで</th>
-<td><a href="https://github.com/yokohamagroovy/support/wiki/20120807-vol.01">詳細</a></th>
-<td><a href="http://tane-maki.net/" target="_blank">URL</a></th>
+<td>『プログラミングgroovy』<br />写経＆実践</td>
+<td>第1章〜<br />第3章 3.2 ひとめぐり まで</td>
+<td><a href="https://github.com/yokohamagroovy/support/wiki/20120807-vol.01">詳細</a></td>
+<td>-----</td>
 </tr>
 
 </table>

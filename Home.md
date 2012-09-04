@@ -1,1 +1,45 @@
 Welcome to the support wiki!
+
+## 活動記録
+<table>
+<tr>
+<th>No.</th>
+<th>開催日時</th>
+<th>開催場所</th>
+<th>内容</th>
+<th>対象範囲</th>
+<th>詳細</th>
+<th>Togetter</th>
+</tr>
+
+<tr>
+<td>#3</td>
+<td>2012/09/04(火)<br />20:00〜22:00</td>
+<td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
+<td>『プログラミングgroovy』<br />写経＆実践</th>
+<td>第3章 3.6 クロージャ まで</th>
+<td>詳細</th>
+<td><a href="http://togetter.com/li/367626" target="_blank">URL</a></th>
+</tr>
+
+<tr>
+<td>#2</td>
+<td>2012/08/20(月)<br />20:00〜22:00</td>
+<td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
+<td>『プログラミングgroovy』<br />写経＆実践</th>
+<td>第3章 3.3 プログラムの構成〜<br />第3章 3.5 データ型 まで</th>
+<td>詳細</th>
+<td><a href="http://togetter.com/li/358862" target="_blank">URL</a></th>
+</tr>
+
+<tr>
+<td>#1</td>
+<td>2012/08/07(火)<br />20:00〜22:00</td>
+<td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
+<td>『プログラミングgroovy』<br />写経＆実践</th>
+<td>第1章〜<br />第3章 3.2 ひとめぐり まで</th>
+<td>詳細</th>
+<td><a href="http://tane-maki.net/" target="_blank">URL</a></th>
+</tr>
+
+</table>

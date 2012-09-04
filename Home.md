@@ -13,7 +13,7 @@ Welcome to the support wiki!
 </tr>
 
 <tr>
-<td>#3</td>
+<td>#03</td>
 <td>2012/09/04(火)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
@@ -23,7 +23,7 @@ Welcome to the support wiki!
 </tr>
 
 <tr>
-<td>#2</td>
+<td>#02</td>
 <td>2012/08/20(月)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
@@ -33,7 +33,7 @@ Welcome to the support wiki!
 </tr>
 
 <tr>
-<td>#1</td>
+<td>#01</td>
 <td>2012/08/07(火)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>

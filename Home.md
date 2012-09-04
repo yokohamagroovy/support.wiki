@@ -18,7 +18,7 @@ Welcome to the support wiki!
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</th>
 <td>第3章 3.6 クロージャ まで</th>
-<td>詳細</th>
+<td>[詳細](https://github.com/yokohamagroovy/support/wiki/20120903-vol.03)</th>
 <td><a href="http://togetter.com/li/367626" target="_blank">URL</a></th>
 </tr>
 
@@ -28,7 +28,7 @@ Welcome to the support wiki!
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</th>
 <td>第3章 3.3 プログラムの構成〜<br />第3章 3.5 データ型 まで</th>
-<td>詳細</th>
+<td>[詳細](https://github.com/yokohamagroovy/support/wiki/20120820-vol.02)</th>
 <td><a href="http://togetter.com/li/358862" target="_blank">URL</a></th>
 </tr>
 
@@ -38,7 +38,7 @@ Welcome to the support wiki!
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</th>
 <td>第1章〜<br />第3章 3.2 ひとめぐり まで</th>
-<td>詳細</th>
+<td>[詳細](https://github.com/yokohamagroovy/support/wiki/20120807-vol.01)</th>
 <td><a href="http://tane-maki.net/" target="_blank">URL</a></th>
 </tr>
 

@@ -18,7 +18,7 @@ Welcome to the support wiki!
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第3章 3.7 コレクション 〜</td>
-<td>詳細</td>
+<td><a href="https://github.com/yokohamagroovy/support/wiki/20120918-vol.04">詳細</a></td>
 <td>URL</td>
 </tr>
 

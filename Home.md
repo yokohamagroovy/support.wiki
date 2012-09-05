@@ -3,7 +3,7 @@ Welcome to the support wiki!
 ## 活動記録
 <table>
 <tr>
-<th style="background-color:red;">No.</th>
+<th style="background-color:#90EE90;">No.</th>
 <th>開催日時</th>
 <th>開催場所</th>
 <th>内容</th>

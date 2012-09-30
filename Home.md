@@ -17,7 +17,7 @@ Welcome to the support wiki!
 <td>2012/10/02(火)<br />20:00〜22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
-<td>第3章 3.9 制御構造 〜</td>
+<td>第3章 3.8 演算子 〜</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20121002-vol.05">詳細</a></td>
 <td>URL</td>
 </tr>

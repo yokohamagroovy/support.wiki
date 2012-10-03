@@ -19,7 +19,7 @@ Welcome to the support wiki!
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第3章 3.8 演算子 〜</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20121002-vol.05">詳細</a></td>
-<td>URL</td>
+<td><a href="http://togetter.com/li/383257" target="_blank">URL</a></td>
 </tr>
 
 <tr>
@@ -29,7 +29,7 @@ Welcome to the support wiki!
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第3章 3.7 コレクション 〜</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20120918-vol.04">詳細</a></td>
-<td>URL</td>
+<td><a href="http://togetter.com/li/381363" target="_blank">URL</a></td>
 </tr>
 
 <tr>

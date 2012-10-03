@@ -67,7 +67,7 @@ Welcome to the support wiki!
 <td>2012/08/07(火)<br />20:00～22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
-<td>第1章〜<br />第3章 3.2 ひとめぐり まで</td>
+<td>第1章～<br />第3章 3.2 ひとめぐり まで</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20120807-vol.01">詳細</a></td>
 <td>-----</td>
 </tr>

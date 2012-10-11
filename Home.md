@@ -18,7 +18,7 @@ Welcome to the support wiki!
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第4章 4.1. Groovy API～</td>
-<td>詳細</td>
+<td>詳細<br /><a href="http://chouseisan.com/schedule/List?h=5d53b33426097355a1299bd6a4988233" target="_blank">調整</a></td>
 <td>URL</td>
 </tr>
 

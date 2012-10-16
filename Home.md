@@ -13,8 +13,18 @@ Welcome to the support wiki!
 </tr>
 
 <tr>
+<td>#07</td>
+<td>2012/10/30(火)<br />20:00～22:00</td>
+<td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
+<td>『プログラミングgroovy』<br />写経＆実践</td>
+<td>第4章 4.1. Groovy API(ビルダー)～</td>
+<td><a href="https://github.com/yokohamagroovy/support/wiki/20121030-vol.07">詳細</a><br /><a href="http://chouseisan.com/schedule/List?h=646b6110174a4278ec97f94a7a945b57" target="_blank">調整</a></td>
+<td>URL</td>
+</tr>
+
+<tr>
 <td>#06</td>
-<td>2012/10/xx(X)<br />20:00～22:00</td>
+<td>2012/10/16(火)<br />20:00～22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第4章 4.1. Groovy API～</td>

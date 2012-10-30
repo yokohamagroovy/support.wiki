@@ -19,7 +19,7 @@ Welcome to the support wiki!
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第4章 4.1. Groovy API(ビルダー)～</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20121030-vol.07">詳細</a><br /><a href="http://chouseisan.com/schedule/List?h=646b6110174a4278ec97f94a7a945b57" target="_blank">調整</a></td>
-<td>URL</td>
+<td><a href="http://togetter.com/li/398984" target="_blank">URL</a></td>
 </tr>
 
 <tr>
@@ -29,7 +29,7 @@ Welcome to the support wiki!
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第4章 4.1. Groovy API～</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20121016-vol.06">詳細</a><br /><a href="http://chouseisan.com/schedule/List?h=5d53b33426097355a1299bd6a4988233" target="_blank">調整</a></td>
-<td>URL</td>
+<td><a href="http://togetter.com/li/390874" target="_blank">URL</a></td>
 </tr>
 
 <tr>

@@ -19,7 +19,7 @@ Welcome to the support wiki!
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第4章 4.1. Groovy API<br />(データベース処理)～</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20121113-vol.08">詳細</a></td>
-<td>URL</td>
+<td><a href="http://togetter.com/li/406673" target="_blank">URL</a></td>
 </tr>
 
 <tr>

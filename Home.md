@@ -13,6 +13,16 @@ Welcome to the support wiki!
 </tr>
 
 <tr>
+<td>#09</td>
+<td>2012/11/27(火)<br />20:00～22:00</td>
+<td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
+<td>『プログラミングgroovy』<br />写経＆実践</td>
+<td>第4章 4.x. XXXXXXXX～</td>
+<td><a href="https://github.com/yokohamagroovy/support/wiki/20121127-vol.09">詳細</a></td>
+<td>URL</td>
+</tr>
+
+<tr>
 <td>#08</td>
 <td>2012/11/13(火)<br />20:00～22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>

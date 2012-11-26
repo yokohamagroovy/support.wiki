@@ -25,7 +25,7 @@ Welcome to the support wiki!
 <tr>
 <td>#08</td>
 <td>2012/11/13(火)<br />20:00～22:00</td>
-<td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
+<td><a href="http://www.atware.co.jp/" target="_blank">株式会社アットウェア</a><br />＠横浜市西区南幸</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
 <td>第4章 4.1. Groovy API<br />(データベース処理)～</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20121113-vol.08">詳細</a></td>

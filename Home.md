@@ -17,7 +17,7 @@ Welcome to the support wiki!
 <td>2012/11/27(火)<br />20:00～22:00</td>
 <td><a href="http://tane-maki.net/" target="_blank">タネマキ</a><br />＠横浜市西区岡野</td>
 <td>『プログラミングgroovy』<br />写経＆実践</td>
-<td>第4章 4.2 Groovy SDK(GDK)～<br />5.2 メタプログラミング</td>
+<td>第4章 4.2 Groovy SDK(GDK)、<br />第5章 5.2 メタプログラミング</td>
 <td><a href="https://github.com/yokohamagroovy/support/wiki/20121127-vol.09">詳細</a></td>
 <td>URL</td>
 </tr>
